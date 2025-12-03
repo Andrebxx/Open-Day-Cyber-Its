@@ -1,0 +1,27 @@
+### !!! PLEASE DON'T DELETE THIS FILE !!!
+###
+### !!! NON CANCELLARE  QUESTO FILE !!!
+###
+wp-load.php
+wp-settings.php
+wp-mail.php
+wp-blog-header.php
+wp-comments-post.php
+xmlrpc.php
+wp-content
+wp-config.php
+license.txt
+wp-admin
+wp-config-sample.php
+.ftpquota
+wp-links-opml.php
+wp-activate.php
+index.php
+wp-trackback.php
+wp-signup.php
+.htaccess
+.avfilelist
+wp-includes
+wp-cron.php
+readme.html
+wp-login.php
